@@ -1,0 +1,5 @@
+{
+  "name": "Voxel Chess 3D",
+  "description": "A high-fidelity 3D chess game featuring voxel-style blocky pieces, full orbital camera controls, and AI move suggestions powered by Gemini.",
+  "requestFramePermissions": []
+}
